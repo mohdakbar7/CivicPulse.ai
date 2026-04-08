@@ -46,10 +46,10 @@ questions when the complaint lacks sufficient detail.
 This system is designed not just as an application, but as an environment for 
 evaluating and improving decision-making agents.
 
-## Hot tu Run 
-- Run the backen: bash python app.py 
-- Open it on port 5000 not on 5500 the frontend and backend are integrated
-- Run http://127.0.0.1:5000 on browser 
+## How to Run 
+- Run the backend: python app.py  
+- The application runs on port 7860 (frontend and backend are integrated)  
+- Open http://localhost:7860 in your browser  
 
 
 ## AI System Overview
